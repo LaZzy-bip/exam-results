@@ -15,6 +15,7 @@ rectangle "ИС «Учёт результатов экзаменов студе�
   ' --- Администратор ---
   usecase "Войти\n(администратор)" as AdminLogin
   usecase "Регистрация\nпользователей" as Register
+  usecase "Экпортировать\nданные" as Export
   usecase "Добавить пользователя" as AddUser
   usecase "Редактировать\nданные пользователя" as EditUser
   usecase "Удалить пользователя" as DeleteUser
@@ -52,6 +53,7 @@ AdminLogin --> DeleteExam
 AdminLogin --> GroupReport
 AdminLogin --> AdminDebts
 AdminLogin --> AdminAvg
+AdminLogin --> Export
 
 Register --> AddUser
 Register --> EditUser
